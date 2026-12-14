@@ -1,0 +1,8 @@
+{
+  "name": "Remix ClearView Kaca Film",
+  "description": "Jasa pemasangan kaca film gedung \u0026 rumah, sandblast motif custom, cutting sticker, dan digital printing profesional di Jakarta \u0026 Jabodetabek. Bergaransi \u0026 tolak panas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
